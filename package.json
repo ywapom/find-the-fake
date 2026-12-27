@@ -1,0 +1,11 @@
+{
+  "name": "find-the-fake",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "test": "cypress run"
+  },
+  "devDependencies": {
+    "cypress": "^16.7.0"
+  }
+}
